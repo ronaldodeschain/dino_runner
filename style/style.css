@@ -18,6 +18,7 @@ button {
 }
 
 #canvas {
+    overflow: hidden;
     touch-action: none;
 }
 
