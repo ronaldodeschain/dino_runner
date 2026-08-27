@@ -5,7 +5,7 @@
 
 html,
 body {
-    /* overflow: hidden; */
+    overflow: hidden;
     margin: 0;
     background:
         radial-gradient(circle at top left, rgba(59, 130, 246, .18), transparent 30%),
